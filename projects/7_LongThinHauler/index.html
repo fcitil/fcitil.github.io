@@ -178,7 +178,7 @@
 
     <p>where \(K_k\) is the Kalman gain, \(\hat{x}_{k|k}\) is the updated state estimate at time \(k\) given observations up to time \(k\), and \(P_{k|k}\) is the updated state covariance.</p>
 
-    <p>The Kalman filter can be implemented recursively by repeating the prediction and update steps for each new measurement. The initial state estimate \(\hat{x}_{0|0}\) and covariance \(P_{0|0}\) need to be specified based on prior knowledge or set to reasonable values. In order incorporate with Kalman filter, dynamic motion of the long thin hauler is modeled with constant velocity. In this regard, we get the following matrices:</p>
+    <p>The Kalman filter can be implemented recursively by repeating the prediction and update steps for each new measurement. The initial state estimate \(\hat{x}_{0|0}\) and covariance \(P_{0|0}\) need to be specified based on prior knowledge or set to reasonable values. To incorporate the Kalman filter, dynamic motion of the long thin hauler is modeled with constant velocity. In this regard, we get the following matrices:</p>
 
     $$\begin{align}
     F_k = \begin{bmatrix} 
@@ -211,7 +211,7 @@
     \end{align}$$
 
     <h4>Outlier Detection and Robustness</h4>
-    <p>Also, in order to eliminate the effect of outliers in the measurement, Mahalanobis distance metric has been employed as a gating mechanism. The Mahalanobis distance is a multi-dimensional generalization of the idea of measuring how many standard deviations away a point is from the mean of a distribution. In the context of the our kalman filter implementation for long thin hauler, the Mahalanobis distance is used to measure how far the current measurement \(z_k\) is from the predicted measurement \(H_k \hat{x}_{k|k-1}\), taking into account the covariance of the predicted measurement. Specifically,the Mahalanobis distance \(d_k\) is calculated as:</p>
+    <p>Also, in order to eliminate the effect of outliers in the measurement, Mahalanobis distance metric has been employed as a gating mechanism. The Mahalanobis distance is a multi-dimensional generalization of the idea of measuring how many standard deviations away a point is from the mean of a distribution. In the context of our Kalman filter implementation for long thin hauler, the Mahalanobis distance is used to measure how far the current measurement \(z_k\) is from the predicted measurement \(H_k \hat{x}_{k|k-1}\), taking into account the covariance of the predicted measurement. Specifically, the Mahalanobis distance \(d_k\) is calculated as:</p>
 
     $$\begin{align}
     \nu_k &= z_k - H_k \hat{x}_{k|k-1} \\
@@ -321,7 +321,7 @@ for each new measurement z_k:
 
   <!-- Footer -->
   <footer>
-    &copy; Copyright 2024 Furkan Çitil.
+    &copy; Copyright 2026 Furkan Çitil.
   </footer>
 
   <!-- Core JavaScript Files -->
